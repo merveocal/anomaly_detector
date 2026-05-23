@@ -12,6 +12,6 @@ logs/
 *.log
 .env
 
-# Büyük model dosyaları (Eğer göndermek istemiyorsan)
+# Büyük model dosyaları
 models/*.pt
 models/*.onnx
