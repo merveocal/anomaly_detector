@@ -1,0 +1,16 @@
+# Sanal ortam
+venv/
+.venv/
+
+# Python geçici dosyaları
+__pycache__/
+*.pyc
+
+# Loglar ve ayarlar
+logs/
+*.log
+.env
+
+# Büyük model dosyaları (Eğer göndermek istemiyorsan)
+models/*.pt
+models/*.onnx

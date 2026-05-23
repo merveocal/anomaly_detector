@@ -1,0 +1,13 @@
+# Endüstriyel Anomali Tespit Sistemi - Bağımlılıklar
+
+# Temel görüntü işleme
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Masaüstü arayüz
+PyQt6>=6.5.0
+
+# Opsiyonel: Derin öğrenme tabanlı tespit
+# anomalib>=1.0.0
+# torch>=2.0.0
+# torchvision>=0.15.0
